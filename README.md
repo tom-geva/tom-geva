@@ -1,7 +1,19 @@
-<p>
-  <img src="./profile.svg" width="100%" alt="Tom Geva - Full-stack developer. Websites: tomgeva.me, m-networks.net, itsmoreno.dev. Email: tom.geva@hotmail.com. Discord: mor_eno." />
-</p>
+<a href="https://tomgeva.me"><picture><source media="(max-width: 1011px)" srcset="art/name-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/name-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/name-light.svg"><img src="art/name-phone.svg" width="846" alt="Tom Geva, full-stack developer. I build websites, web apps, desktop tools and bots. I do every part myself, from the first screen to the database."></picture></a>
 
-<p align="center">
-  <a href="https://tomgeva.me">tomgeva.me</a> · <a href="https://m-networks.net">m-networks.net</a> · <a href="https://itsmoreno.dev">itsmoreno.dev</a> · <a href="mailto:tom.geva@hotmail.com">email</a>
-</p>
+<br>
+
+<picture><source media="(max-width: 1011px)" srcset="art/services-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/services-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/services-light.svg"><img src="art/services-phone.svg" width="846" alt="Websites: Fast, hand-built, and easy to find and to use. Web apps: Logins, payments and data. They keep working offline. Desktop tools: Windows apps and services that quietly keep running. Bots: Discord bots for whole communities."></picture>
+
+<br>
+
+<picture><source media="(max-width: 1011px)" srcset="art/how-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/how-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/how-light.svg"><img src="art/how-phone.svg" width="846" alt="How I work. The whole product: Interface, server, database, tests and launch come from one person, so nothing gets lost between teams. Tests that press buttons: Automated tests use a product the way a person does, and catch what breaks before you see it. Honest about limits: I tell you what a thing can’t do as plainly as what it can."></picture>
+
+<br>
+
+<picture><source media="(max-width: 1011px)" srcset="art/with-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/with-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/with-light.svg"><img src="art/with-phone.svg" width="846" alt="What I work with. Web apps: React, TypeScript, Next.js, Vite. Servers and data: Postgres, TimescaleDB, Redis, Fastify, Cloudflare Workers. Websites: Hand-written CSS, Astro, WebGL. Desktop and mobile: Electron, native Windows code, Capacitor, Kotlin. Bots: Python, discord.py. Tests: Vitest, Playwright, pgTAP."></picture>
+
+<br>
+
+<a href="mailto:contact@tomgeva.me"><picture><source media="(max-width: 1011px)" srcset="art/hello-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/hello-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/hello-light.svg"><img src="art/hello-phone.svg" width="846" alt="Say hello. Tell me what you need. Email is best: contact@tomgeva.me. On Discord I’m mor_eno."></picture></a>
+
+<a href="https://tomgeva.me"><picture><source media="(max-width: 1011px)" srcset="art/link-site-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/link-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/link-site-light.svg"><img src="art/link-site-phone.svg" width="434" alt="tomgeva.me: My own site"></picture></a><a href="mailto:contact@tomgeva.me"><picture><source media="(max-width: 1011px)" srcset="art/link-mail-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/link-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/link-mail-light.svg"><img src="art/link-mail-phone.svg" width="412" alt="contact@tomgeva.me: Write to me"></picture></a><a href="https://m-networks.net"><picture><source media="(max-width: 1011px)" srcset="art/link-mnetworks-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/link-mnetworks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/link-mnetworks-light.svg"><img src="art/link-mnetworks-phone.svg" width="434" alt="m-networks.net: Websites for businesses"></picture></a><a href="https://itsmoreno.dev"><picture><source media="(max-width: 1011px)" srcset="art/link-itsmoreno-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="art/link-itsmoreno-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/link-itsmoreno-light.svg"><img src="art/link-itsmoreno-phone.svg" width="412" alt="itsmoreno.dev: Bots for communities"></picture></a>
