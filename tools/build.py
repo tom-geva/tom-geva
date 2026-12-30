@@ -47,11 +47,11 @@ for th in ("dark", "light", "phone"):
     p.body += (Wall(["SAY", "HELLO"], iw, 400, 10, 262, 15, 70, 2.4, 1.7) if big else Wall(["SAY", "HELLO"], iw, 220, 6, 140, 7, 32, 2.4, 1.7, 4)).svg(x, 0 if big else 24, p.hot, p.hot)
     if big:
         p.t(0, 466, 26, 700, "Tell me what you need.")
-        p.t(C2, 464, 21, 450, ["Email is best. On Discord I’m mor_eno."], p.soft)
+        p.t(C2, 464, 21, 450, ["Email is best."], p.soft)
         p.save("hello" + n, 500, "Say hello")
     else:
         p.t(24, 288, 21, 700, "Tell me what you need.")
-        p.t(24, 320, 16.5, 450, ["Email is best. On Discord I’m mor_eno."], p.soft)
+        p.t(24, 320, 16.5, 450, ["Email is best."], p.soft)
         p.save("hello" + n, 346, "Say hello")
 
     for i, (k, a, b) in enumerate(LINKS):
@@ -78,7 +78,7 @@ URL = {"site": "https://tomgeva.me", "mail": "mailto:contact@tomgeva.me", "mnetw
 md = [
     f'<a href="https://tomgeva.me">{pic("name", "Tom Geva, full-stack developer. I build websites, web apps, desktop tools and bots. I do every part myself, from the first screen to the database.")}</a>',
     pic("services", say(SERVICES)),
-    f'<a href="mailto:contact@tomgeva.me">{pic("hello", "Say hello. Tell me what you need. Email is best: contact@tomgeva.me. On Discord I’m mor_eno.")}</a>',
+    f'<a href="mailto:contact@tomgeva.me">{pic("hello", "Say hello. Tell me what you need. Email is best: contact@tomgeva.me.")}</a>',
     "".join(f'<a href="{URL[k]}">{pic("link-" + k, f"{a}: {b}", 412 if i % 2 else C2)}</a>' for i, (k, a, b) in enumerate(LINKS)),
 ]
 import os
