@@ -8,38 +8,12 @@ SERVICES = [
     ("Desktop tools", ["Windows apps and services", "that quietly keep running."]),
     ("Bots", ["Discord bots for whole", "communities."]),
 ]
-HOW = [
-    ("The whole product", ["Interface, server, database, tests and", "launch come from one person, so nothing", "gets lost between teams."]),
-    ("Tests that press buttons", ["Automated tests use a product the way", "a person does, and catch what breaks", "before you see it."]),
-    ("Honest about limits", ["I tell you what a thing can’t do as", "plainly as what it can."]),
-]
-WITH = [
-    ("Web apps", ["React, TypeScript, Next.js, Vite"]),
-    ("Servers and data", ["Postgres, TimescaleDB, Redis, Fastify,", "Cloudflare Workers"]),
-    ("Websites", ["Hand-written CSS, Astro, WebGL"]),
-    ("Desktop and mobile", ["Electron, native Windows code,", "Capacitor, Kotlin"]),
-    ("Bots", ["Python, discord.py"]),
-    ("Tests", ["Vitest, Playwright, pgTAP"]),
-]
 LINKS = [
     ("site", "tomgeva.me", "My own site"),
     ("mail", "contact@tomgeva.me", "Write to me"),
     ("mnetworks", "m-networks.net", "Websites for businesses"),
     ("itsmoreno", "itsmoreno.dev", "Bots for communities"),
 ]
-
-
-def rows(p, y, items, big):
-    for h, t in items:
-        if big:
-            p.t(0, y, 23, 700, h)
-            p.t(C2, y, 19, 450, t, p.soft)
-            y += max(1, len(t)) * 27.55 + 27
-        else:
-            p.t(24, y, 20, 700, h)
-            p.t(24, y + 29, 16.5, 450, t, p.soft)
-            y += 29 + len(t) * 24 + 24
-    return y
 
 
 for th in ("dark", "light", "phone"):
@@ -68,12 +42,6 @@ for th in ("dark", "light", "phone"):
         p.t(cx, cy, 26 if big else 20, 700, h, mark, extra=wall.on(i, p.ink, p.hot))
         p.t(cx, cy + (34 if big else 28), 19 if big else 16.5, 450, t, p.soft)
     p.save("services" + n, 760 if big else 728, "Websites, web apps, desktop tools and bots")
-
-    for name, title, items in (("how", "How I work", HOW), ("with", "What I work with", WITH)):
-        p = Page(th, W)
-        p.t(x, 46 if big else 56, 44 if big else 30, 800, title)
-        y = rows(p, 112 if big else 100, items, big)
-        p.save(name + n, round(y + (14 if big else -18)), title)
 
     p = Page(th, W)
     p.body += (Wall(["SAY", "HELLO"], iw, 400, 10, 262, 15, 70, 2.4, 1.7) if big else Wall(["SAY", "HELLO"], iw, 220, 6, 140, 7, 32, 2.4, 1.7, 4)).svg(x, 0 if big else 24, p.hot, p.hot)
@@ -110,8 +78,6 @@ URL = {"site": "https://tomgeva.me", "mail": "mailto:contact@tomgeva.me", "mnetw
 md = [
     f'<a href="https://tomgeva.me">{pic("name", "Tom Geva, full-stack developer. I build websites, web apps, desktop tools and bots. I do every part myself, from the first screen to the database.")}</a>',
     pic("services", say(SERVICES)),
-    pic("how", "How I work. " + say(HOW)),
-    pic("with", "What I work with. " + say(WITH)),
     f'<a href="mailto:contact@tomgeva.me">{pic("hello", "Say hello. Tell me what you need. Email is best: contact@tomgeva.me. On Discord I’m mor_eno.")}</a>',
     "".join(f'<a href="{URL[k]}">{pic("link-" + k, f"{a}: {b}", 412 if i % 2 else C2)}</a>' for i, (k, a, b) in enumerate(LINKS)),
 ]
